@@ -1,0 +1,45 @@
+Welcome to the SQL Tools Service wiki! This is a .Net Core-based application supporting SQL Connection, Query Execution, Intellisense and other actions. It's intended for use together with a front-end app such as the [MSSQL extension for Visual Studio Code](https://github.com/Microsoft/vscode-mssql). This wiki will focus primarily on how to build, test, and commit to this repository.
+
+# Setup and run the service
+## Prerequisites to build the repository
+1. Install .Net Core
+  * Install the .Net Core SDK from https://www.microsoft.com/net/core
+  * Select the platform for your current OS and install
+
+2. Set up CLI or IDE integration (optional):
+  * Option 1: Visual Studio Integration (for Windows dev): On the .Net Core install page there should be a link for .Net Core SDK for Windows.  Click that and run the installer
+  * Option 2: Visual Studio Code support: install VSCode, go to the Extensions tab and type "C#". Install the extension and restart VSCode
+
+## Clone the repository
+* Start a command line
+* Create a directory where you want to keep your repositories (e.g. C:\repos)
+* Navigate to that directory and type `git clone https://github.com/Microsoft/sqltoolsservice.git`
+
+## Building
+* Navigate to the `<root>/src/Microsoft.SqlTools.ServiceLayer` folder
+* Run `dotnet restore` to restore dependencies
+* Run `dotnet build` to build the project
+* Run `dotnet publish` to create the project and its dependencies in a way that's usable by vscode-mssql
+
+## Testing
+
+### Testing in Visual Studio
+* Open Visual Studio, go to `File -> Open -> Project/Solution`, and open the `<root>/sqltoolsservice.sln` solution file
+* This will open the project and should automatically initiate a `dotnet restore` action for you
+* Open `Test -> Windows -> Test Explorer` and build the solution to view all available tests
+* You can run one or all tests easily from inside Visual Studio
+
+### Command-line testing
+* Build the test code in a similar way to src: 
+  * Navigate to the `<root>/test` folder and run `dotnet restore`. This will restore for all test projects
+  * The main unit tests are under `<root>/test/Microsoft.SqlTools.ServiceLayer.Test`. Run `dotnet build` on this
+* Run `dotnet test` in the test project's folder to build and execute these unit tests
+  * You should see a === TEST EXECUTION SUMMARY === that includes results of running the ServiceLayer unit tests
+
+### Testing in Visual Studio Code
+* Navigate to the <root>/sqltoolsservice folder
+* Run "code ." to launch VS Code 
+* On the lower-right of the status bar, you should see "3 Projects" listed (or similar). Click on this and choose `project.json/test/Microsoft.SqlTools.ServiceLayer.test` from the dropdown so that the main unit test project is selected
+* Open a test file, for example `test/LanguageServer/LanguageServiceTests.cs`
+* You should see options to `run test` and `debug test` appearing for each method. Click on these to execute / debug a specific test. For a full test run the command-line integration is still recommended.
+
