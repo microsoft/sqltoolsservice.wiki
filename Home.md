@@ -43,3 +43,5 @@ Welcome to the SQL Tools Service wiki! This is a .Net Core-based application sup
 * Open a test file, for example `test/LanguageServer/LanguageServiceTests.cs`
 * You should see options to `run test` and `debug test` appearing for each method. Click on these to execute / debug a specific test. For a full test run the command-line integration is still recommended.
 
+## Versioning Scheme
+The versioning scheme for this project follows the [semver](https://docs.npmjs.com/misc/semver) versioning system.
