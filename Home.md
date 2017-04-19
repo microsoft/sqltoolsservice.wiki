@@ -6,6 +6,9 @@ Welcome to the SQL Tools Service wiki! This is a .Net Core-based application sup
   * Install the .Net Core SDK from https://www.microsoft.com/net/core
   * Select the platform for your current OS and install
 
+Note that the tools service is built against .NET Core 1.0 and the global.json explicitly requests version build 3156. Please download the VS2015 .NET Core tools from https://go.microsoft.com/fwlink/?LinkID=827546
+
+
 2. Set up CLI or IDE integration (optional):
   * Option 1: Visual Studio Integration (for Windows dev): On the .Net Core install page there should be a link for .Net Core SDK for Windows.  Click that and run the installer
   * Option 2: Visual Studio Code support: install VSCode, go to the Extensions tab and type "C#". Install the extension and restart VSCode
