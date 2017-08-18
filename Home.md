@@ -21,8 +21,8 @@ Note that the tools service is built against .NET Core 1.0 and the global.json e
 ## Building
 * Navigate to the `<root>/src/Microsoft.SqlTools.ServiceLayer` folder
 * Run `dotnet restore` to restore dependencies
-* Run `dotnet build` to build the project
-* Run `dotnet publish` to create the project and its dependencies in a way that's usable by vscode-mssql
+* Run `dotnet build [-r|--runtime]` to build the project
+* Run `dotnet publish [-r|--runtime]` to create the project and its dependencies in a way that's usable by vscode-mssql
 
 ## Testing
 
