@@ -26,6 +26,8 @@ Note that the tools service is built against .NET Core 1.0 and the global.json e
 * Run `dotnet build [-r|--runtime]` to build the project
 * Run `dotnet publish [-r|--runtime]` to create the project and its dependencies in a way that's usable by vscode-mssql
 
+[Update: try `dotnet build --runtime win10-x64` for windows10 if you have error during build]
+
 ## Testing
 
 ### Testing in Visual Studio
