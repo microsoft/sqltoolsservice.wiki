@@ -80,4 +80,6 @@ If you want to generate the settings
 * Setup your connection instances xml file
 	* Create an xml file using the template test\Microsoft.SqlTools.ServiceLayer.TestEnvConfig\SQLConnectionInstancesTemplate.xml
 	* Add your connection information to the xml file. At this moment the tests are only looking for the defaultssql2016 instance as OnPrem and defaultSqlAzureV12 as Azure. 
-	* Run the following command to generate the settings: Test\Microsoft.SqlTools.ServiceLayer.TestEnvConfig\generateSQLConnectionSettings.bat [path to the instances xml file]
+	* Go to the `test\Microsoft.SqlTools.ServiceLayer.TestEnvConfig` directory in a command window and run the following command to generate the settings:  `dotnet run [path to the instances xml file]`
+
+Once this is done, you can run just the integration tests by going to the `test\Microsoft.SqlTools.ServiceLayer.IntegrationTests` directory in a command window and running `dotnet test`
