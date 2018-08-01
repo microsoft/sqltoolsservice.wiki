@@ -9,8 +9,8 @@ Welcome to the SQL Tools Service wiki! This is a .Net Core-based application sup
 [Update: if you get error after run `dotnet restore`, try uninstall .Net Core 1.0.3 and update it to 2.1.0 from https://www.microsoft.com/net/download/dotnet-core/sdk-2.1.300]
 
 2. Set up CLI or IDE integration (optional):
-  * Option 1: Visual Studio Integration (for Windows dev): On the .Net Core install page there should be a link for .Net Core SDK for Windows.  Click that and run the installer
-  * Option 2: Visual Studio Code support: install VSCode, go to the Extensions tab and type "C#". Install the extension and restart VSCode
+  * Option 1: Visual Studio Code support: install VSCode, go to the Extensions tab and type "C#". Install the extension and restart VSCode
+  * Option 2: Visual Studio Integration (for Windows dev): On the .Net Core install page there should be a link for .Net Core SDK for Windows.  Click that and run the installer
 
 ## Clone the repository
 * Start a command line
