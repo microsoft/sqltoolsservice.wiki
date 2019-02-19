@@ -2,10 +2,10 @@ Welcome to the SQL Tools Service wiki! This is a .Net Core-based application sup
 
 # Setup and run the service
 ## Prerequisites to build the repository
-1. Install latest v2.1 .Net Core from https://www.microsoft.com/net/download/dotnet-core/2.1
+1. Install latest v2.2 .Net Core from https://www.microsoft.com/net/download/dotnet-core/2.2
   * Select the platform for your current OS and install
     
-[Update: if you get error after run `dotnet restore`, try uninstall .Net Core 1.0.3 and update it to 2.1.0 from https://www.microsoft.com/net/download/dotnet-core/sdk-2.1.300]
+[Update: if you get error after run `dotnet restore`, try uninstalling earlier versions of .NET Core and then installing the latest v2.2]
 
 2. Set up CLI or IDE integration (optional):
   * Option 1: Visual Studio Code support: install VSCode, go to the Extensions tab and type "C#". Install the extension and restart VSCode
