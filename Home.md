@@ -35,7 +35,7 @@ Welcome to the SQL Tools Service wiki! This is a .Net Core-based application sup
 ### Command-line testing
 * Build the test code in a similar way to src: 
   * Navigate to the `<root>/test` folder and run `dotnet restore`. This will restore for all test projects
-  * The main unit tests are under `<root>/test/Microsoft.SqlTools.ServiceLayer.Test`. Run `dotnet build` on this
+  * The main unit tests are under `<root>/test/Microsoft.SqlTools.ServiceLayer.UnitTests`. Run `dotnet build` on this
 * Run `dotnet test` in the test project's folder to build and execute these unit tests
   * You should see a === TEST EXECUTION SUMMARY === that includes results of running the ServiceLayer unit tests
 
