@@ -19,8 +19,8 @@ Welcome to the SQL Tools Service wiki! This is a .Net Core-based application sup
 ## Building
 * Navigate to the `<root>/src/Microsoft.SqlTools.ServiceLayer` folder
 * Run `dotnet restore` to restore dependencies
-* Run `dotnet build [-r|--runtime]` to build the project
-* Run `dotnet publish [-r|--runtime]` to create the project and its dependencies in a way that's usable by vscode-mssql
+* Run `dotnet build [-r|--runtime]` to build the project and its dependencies separately. By default this will create a folder in `src/Microsoft.SqlTools.ServiceLayer/bin/Debug` that will contain the built binaries.
+* Run `dotnet publish [-r|--runtime]` to create the project and its full set of dependencies needed for runtime. These will be created in `src/Microsoft.SqlTools.ServiceLayer/bin/Debug/netcoreapp#.#/publish` by default.
 
 [Update: try `dotnet build --runtime win10-x64` for windows10 if you have error during build]
 
