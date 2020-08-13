@@ -24,6 +24,8 @@ Welcome to the SQL Tools Service wiki! This is a .Net Core-based application sup
 
 [Update: try `dotnet build --runtime win10-x64` for windows10 if you have error during build]
 
+**Note** If you are adding/modifying strings in the `sr.strings` file then you will need to run the full build script, see https://github.com/microsoft/sqltoolsservice/blob/main/BUILD.md#build for more details. 
+
 ## Testing
 
 ### Testing in Visual Studio
