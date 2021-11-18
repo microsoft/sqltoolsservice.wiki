@@ -81,24 +81,3 @@ If you want to generate the settings
 	* Go to the `test\Microsoft.SqlTools.ServiceLayer.TestEnvConfig` directory in a command window and run the following command to generate the settings:  `dotnet run [path to the instances xml file]`
 
 Once this is done, you can run just the integration tests by going to the `test\Microsoft.SqlTools.ServiceLayer.IntegrationTests` directory in a command window and running `dotnet test`
-
-## Localization
-To update the strings in STS, the following steps should be followed:
-
-* Update sr.strings with the strings you want to add, then run the srgen task in build.
-
-* This will create newly generated sr.cs, sr.resx, and sr.xlf files with the new strings added.
-
-* Create a Pull Request with these changes to STS (either as part of a feature PR or on its own). 
-
-* Wait a couple of days for a PR containing updated LCL files to come back from the localization team.
-
-* Merge the LCL PR into STS, wait for the next day for a new build from this pipeline: https://dev.azure.com/ms/sqltoolsservice/_build?definitionId=437
-
-* Download the drop ZIP file under artifacts from the latest run in the pipeline containing the changes.
-
-* Copy over the localized XLF files, each found in path: `drop/loc/<language>/src/Microsoft.SqlTools.ServiceLayer/Localization/sr.<language>.xlf` into the transXliff folder: `sqltoolsservice/src/Microsoft.SqlTools.ServiceLayer/Localization/transXliff`
-
-* Run the srgen task once more and it will update the localized resx files appropriately with the latest strings.
-
-* Create a PR with these updated files and merge it into STS.
