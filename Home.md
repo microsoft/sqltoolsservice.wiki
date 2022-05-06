@@ -83,3 +83,19 @@ If you want to generate the settings
 	* Go to the `test\Microsoft.SqlTools.ServiceLayer.TestEnvConfig` directory in a command window and run the following command to generate the settings:  `dotnet run [path to the instances xml file]`
 
 Once this is done, you can run just the integration tests by going to the `test\Microsoft.SqlTools.ServiceLayer.IntegrationTests` directory in a command window and running `dotnet test`
+
+## Troubleshooting
+
+### `BadImageFormatException` when running tests from Visual Studio
+
+e.g. 
+```
+OneTimeSetUp: System.TypeInitializationException : The type initializer for 'Microsoft.SqlTools.ServiceLayer.Test.Common.TestServiceProvider' threw an exception.
+  ----> System.Reflection.ReflectionTypeLoadException : Unable to load one or more of the requested types.
+Could not load file or assembly 'Microsoft.SqlServer.Migration.SkuRecommendation, Version=0.0.0.0, Culture=neutral, PublicKeyToken=dc5fc6b3805d108a'. An attempt was made to load a program with an incorrect format.
+Could not load file or assembly 'Microsoft.SqlServer.Migration.Assessment, Version=0.0.0.0, Culture=neutral, PublicKeyToken=15194179b10d770a'. An attempt was made to load a program with an incorrect format.
+  ----> System.BadImageFormatException : Could not load file or assembly 'Microsoft.SqlServer.Migration.SkuRecommendation, Version=0.0.0.0, Culture=neutral, PublicKeyToken=dc5fc6b3805d108a'. An attempt was made to load a program with an incorrect format.
+  ----> System.BadImageFormatException : Could not load file or assembly 'Microsoft.SqlServer.Migration.Assessment, Version=0.0.0.0, Culture=neutral, PublicKeyToken=15194179b10d770a'. An attempt was made to load a program with an incorrect format.
+```
+This is likely because the test explorer is set to use the x86 architecture for AnyCPU builds (the default configuration). To fix this click the dropdown arrow next to the gear (settings) icon in the Test Explorer, select `Processor Architecture for AnyCPU projects` and select either `Auto` or `x64`, then re-run the tests. 
+
