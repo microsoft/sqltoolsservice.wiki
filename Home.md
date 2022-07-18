@@ -58,7 +58,7 @@ The versioning scheme for this project follows the [semver](https://docs.npmjs.c
 Tests run against real servers and databases for many end to end tests. To set this up:
 
 Prerequisites
-* A local SQL Server 2016 or SQL Server v.Next server
+* A local SQL Server 2019+
 * An Azure server (for the Azure specific tests). 
 	* Note that when submitting a PR, these tests will be run so can be skipped locally if this is a problem
 
@@ -79,7 +79,7 @@ If you have VSCode and the MSSQL extension installed
 If you want to generate the settings
 * Setup your connection instances xml file
 	* Create an xml file using the template test\Microsoft.SqlTools.ServiceLayer.TestEnvConfig\SQLConnectionInstancesTemplate.xml
-	* Add your connection information to the xml file. At this moment the tests are only looking for the defaultssql2016 instance as OnPrem and defaultSqlAzureV12 as Azure. 
+	* Add your connection information to the xml file. At this moment the tests are only looking for the defaultssql2019 instance as OnPrem and defaultSqlAzureV12 as Azure. 
 	* Go to the `test\Microsoft.SqlTools.ServiceLayer.TestEnvConfig` directory in a command window and run the following command to generate the settings:  `dotnet run [path to the instances xml file]`
 
 Once this is done, you can run just the integration tests by going to the `test\Microsoft.SqlTools.ServiceLayer.IntegrationTests` directory in a command window and running `dotnet test`
