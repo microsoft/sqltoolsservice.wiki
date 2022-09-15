@@ -59,6 +59,7 @@ Tests run against real servers and databases for many end to end tests. To set t
 
 Prerequisites
 * A local SQL Server 2019+
+   * A quick way to set up a local instance is to use the SQL docker container. Install Docker and then run `docker run -e ACCEPT_EULA=Y -e "SA_PASSWORD=******" -p 1433:1433 --name sqlserver -d mcr.microsoft.com/mssql/server:2019-latest` (entering the password to use) to create a container with a 2019 instance, then use `localhost` as the server in the connection string
 * An Azure server (for the Azure specific tests). 
 	* Note that when submitting a PR, these tests will be run so can be skipped locally if this is a problem
 
