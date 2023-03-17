@@ -1,15 +1,15 @@
-Welcome to the SQL Tools Service wiki! This is a .Net Core-based application supporting SQL Connection, Query Execution, Intellisense and other actions. It's intended for use together with a front-end app such as the [MSSQL extension for Visual Studio Code](https://github.com/Microsoft/vscode-mssql). This wiki will focus primarily on how to build, test, and commit to this repository.
+Welcome to the SQL Tools Service wiki! This is a .NET-based application supporting SQL Connection, Query Execution, Intellisense and other actions. It's intended for use together with a front-end app such as the [MSSQL extension for Visual Studio Code](https://github.com/Microsoft/vscode-mssql). This wiki will focus primarily on how to build, test, and commit to this repository.
 
 # Setup and run the service
 ## Prerequisites to build the repository
-1. Install version of .Net Core corresponding to the version in [global.json](https://github.com/microsoft/sqltoolsservice/blob/main/global.json#L3) from https://www.microsoft.com/net/download/dotnet-core
+1. Install version of .NET corresponding to the version in [global.json](https://github.com/microsoft/sqltoolsservice/blob/main/global.json#L3) from https://dotnet.microsoft.com/download/dotnet
   * Select the platform for your current OS and install
     
-[Update: if you get error after run `dotnet restore`, try uninstalling earlier versions of .NET Core and then installing the version from step 1]
+[Update: if you get error after run `dotnet restore`, try uninstalling earlier versions of .NET and then installing the version from step 1]
 
 2. Set up CLI or IDE integration (optional):
   * Option 1: Visual Studio Code support: install VSCode, go to the Extensions tab and type "C#". Install the extension and restart VSCode
-  * Option 2: Visual Studio Integration (for Windows dev): On the .Net Core install page there should be a link for .Net Core SDK for Windows.  Click that and run the installer
+  * Option 2: Visual Studio Integration (for Windows dev): On the .NET install page there should be a link for .NET SDK for Windows.  Click that and run the installer
 
 ## Clone the repository
 * Start a command line
