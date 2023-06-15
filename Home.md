@@ -28,6 +28,12 @@ Welcome to the SQL Tools Service wiki! This is a .NET-based application supporti
 
 **Note** If you are adding/modifying strings in the `sr.strings` file then you will need to run the full build script, see https://github.com/microsoft/sqltoolsservice/blob/main/BUILD.md#build for more details. 
 
+## Localization
+* Add any localized string to the [sr.strings](https://github.com/microsoft/sqltoolsservice/blob/main/src/Microsoft.SqlTools.ServiceLayer/Localization/sr.strings). 
+* Execute build.cmd to generate .resx files, When processed by the String Resource Tool, this file generates both a .CS and a .RESX file with the same name as the file. The .CS file contains a class which can be used to access these string resources, including the ability to format in parameters, which are identified with the .NET {x} format.
+* Issue: build.ps1 cannot be loaded because running scripts is disabled on this system. For more infomration, see about_Execution_Policies at [https:/go.microsoft.com/fwlink/?LinkID=135170](https:/go.microsoft.com/fwlink/?LinkID=135170)
+    * Fix: Need to change the execution policy of CurrentUser to build the file. `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -scope CurrentUser` 
+
 ## Testing
 
 ### Testing in Visual Studio
