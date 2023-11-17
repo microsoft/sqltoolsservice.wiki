@@ -40,6 +40,9 @@ To add and use a localized string follow these steps:
    * The key can include parameters in the form `<key>(param1, param2, etc.)`, which are then inserted into placeholders in the string denoted by `{#}` where `#` is the index of the parameter (starting at 0). This should be used whenever you have non-localized values (such as a server name) to insert into a string.
 * Execute `build.cmd --target=SRGen` to generate .resx and sr.cs files. The .cs file contains a class which can be used to access these string resources in your code
 
+> [!NOTE]
+> Running `build.sh --target=SRGen` on macOS currently requires Mono to be installed, resulting in the output XML differing in formatting.  To minimize diffs, we currently recommend running this command on Windows.
+
 ### Troubleshooting
 * Issue: `build.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at [https:/go.microsoft.com/fwlink/?LinkID=135170](https:/go.microsoft.com/fwlink/?LinkID=135170)`
     * Fix: Need to change the execution policy of CurrentUser to build the file. `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -scope CurrentUser` 
